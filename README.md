@@ -22,7 +22,7 @@ styleval/
 
 ### 🖼️ 2.1 Content and style images
 
-Use `content/` for content images and `style/` for style references. Original filenames and image formats are preserved.
+Use `content/` for content images and `style/` for style references. Filenames in all four folders use three-digit numbers, such as `001.jpg`, `011.jpg`, and `005.png`. Numeric IDs and file extensions are preserved.
 
 ### 🌍 2.2 Real-world subset
 
